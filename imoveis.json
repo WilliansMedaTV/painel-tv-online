@@ -1,7 +1,29 @@
 {
-  "gerado_em": "2026-11-29T19:23:08",
-  "total": 13,
+  "gerado_em": "2026-11-30T20:49:21",
+  "total": 16,
   "imoveis": [
+    {
+      "id": 14097,
+      "codigo": "14097",
+      "titulo_tipo": "Casa 3 quartos",
+      "endereco": "Rua Serra do Bocaina, 65, Rua Serra do Bocaina, Guarulhos - SP",
+      "captador": "Denize Magalhães",
+      "tipo_negociacao": "Venda",
+      "valor": 1500000,
+      "quartos": 3,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14097/media/casa-3-quartos-rua-serra-do-bocaina-guarulhos-sp--a189de75--small.jpg"
+    },
+    {
+      "id": 14096,
+      "codigo": "14096",
+      "titulo_tipo": "Apartamento 2 quartos",
+      "endereco": "Rua Vicenzo Paciulo, 277 - apt 196, Jardim Las Vegas, Guarulhos - SP",
+      "captador": "Dalva Barros",
+      "tipo_negociacao": "Venda",
+      "valor": 310000,
+      "quartos": 2,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14096/media/apartamento-2-quartos-jardim-las-vegas-guarulhos-sp--20ac0ca7--small.jpg"
+    },
     {
       "id": 14095,
       "codigo": "14095",
@@ -144,6 +166,17 @@
       "valor": 8000,
       "quartos": null,
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/3711/media/789c333231373232323332303231303534ceae482c2fcf32000038c005c7--small.jpg"
+    },
+    {
+      "id": 106,
+      "codigo": "106",
+      "titulo_tipo": "Loja",
+      "endereco": "Avenida Papa João XXIII, 350 - loja 3, Cidade Maia, Guarulhos - SP",
+      "captador": "Dalva Barros",
+      "tipo_negociacao": "Locação",
+      "valor": 6000,
+      "quartos": null,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/106/media/789c33353630343430333230323130352ccdceac4c364d340100392405ae--small.jpg"
     }
   ],
   "campeao_venda": {
@@ -168,7 +201,7 @@
     "valor": 1250,
     "quartos": 1,
     "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/13886/media/kitnet-1-quarto-jardim-bom-clima-guarulhos-sp--cbf744ab--small.jpg",
-    "buscas": 57
+    "buscas": 63
   },
   "tipologia_mais_buscada_venda": {
     "tipo": "Apartamento",
@@ -182,6 +215,6 @@
     "bairro": "Jardim Bom Clima",
     "valor_medio": 1217,
     "quantidade_imoveis": 3,
-    "buscas": 68
+    "buscas": 75
   }
 }
