@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-11-30T20:49:21",
-  "total": 16,
+  "gerado_em": "2026-12-01T03:19:37",
+  "total": 11,
   "imoveis": [
     {
       "id": 14097,
@@ -80,61 +80,6 @@
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14088/media/sobrado-3-quartos-vila-mazzei-sao-paulo-sp--241771a3--small.jpg"
     },
     {
-      "id": 14087,
-      "codigo": "14087",
-      "titulo_tipo": "Apartamento 2 quartos",
-      "endereco": "Rua Doutor Solon Fernandes, 230 - 64, Vila Rosália, Guarulhos - SP",
-      "captador": "Eddy Silva",
-      "tipo_negociacao": "Locação",
-      "valor": 2200,
-      "quartos": 2,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14087/media/apartamento-2-quartos-vila-rosalia-guarulhos-sp--909232fc--small.jpg"
-    },
-    {
-      "id": 14086,
-      "codigo": "14086",
-      "titulo_tipo": "Apartamento 2 quartos",
-      "endereco": "Rua Jacinto, 276 - 31, Jardim Maria Dirce, Guarulhos - SP",
-      "captador": "Eddy Silva",
-      "tipo_negociacao": "Locação",
-      "valor": 1350,
-      "quartos": 2,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14086/media/apartamento-2-quartos-jardim-maria-dirce-guarulhos-sp--1e2ae242--small.jpg"
-    },
-    {
-      "id": 14085,
-      "codigo": "14085",
-      "titulo_tipo": "Apartamento 3 quartos",
-      "endereco": "Praça Capitão Alberto Mendes Júnior, 71 - ap. 162, Centro, Guarulhos - SP",
-      "captador": "Dalva Barros",
-      "tipo_negociacao": "Venda",
-      "valor": 1010000,
-      "quartos": 3,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14085/media/apartamento-3-quartos-centro-guarulhos-sp--04df4788--small.jpg"
-    },
-    {
-      "id": 14084,
-      "codigo": "14084",
-      "titulo_tipo": "Área",
-      "endereco": "Estrada do Elenco, 835 - 1, Jardim Dona Meri, Guarulhos - SP",
-      "captador": "Wagner Xavier",
-      "tipo_negociacao": "Venda",
-      "valor": 52800000,
-      "quartos": null,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14084/media/area-jardim-dona-meri-guarulhos-sp--c8031c71--small.jpg"
-    },
-    {
-      "id": 14080,
-      "codigo": "14080",
-      "titulo_tipo": "Chácara / Sítio / Granja 3 quartos",
-      "endereco": "Estrada Esmeria Maria Rodrigues, 85, Correa, Arujá - SP",
-      "captador": "Denize Magalhães",
-      "tipo_negociacao": "Venda",
-      "valor": 2600000,
-      "quartos": 3,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14080/media/chacara--sitio--granja-3-quartos-canjicas-aruja-sp--8e518b2a--small.jpg"
-    },
-    {
       "id": 14079,
       "codigo": "14079",
       "titulo_tipo": "Casa 2 quartos",
@@ -179,42 +124,8 @@
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/106/media/789c33353630343430333230323130352ccdceac4c364d340100392405ae--small.jpg"
     }
   ],
-  "campeao_venda": {
-    "id": 13686,
-    "codigo": "13686",
-    "titulo_tipo": "Sobrado 2 quartos",
-    "endereco": "Rua do Capote, 15, Macedo, Guarulhos - SP",
-    "captador": "Wagner Xavier",
-    "tipo_negociacao": "Venda",
-    "valor": 670000,
-    "quartos": 2,
-    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/13686/media/sobrado-3-quartos-macedo-guarulhos-sp--4f3ba16e--small.jpg",
-    "buscas": 12
-  },
-  "campeao_locacao": {
-    "id": 13886,
-    "codigo": "13886",
-    "titulo_tipo": "Kitnet 1 quarto",
-    "endereco": "Rua Professor Vasco de Queiroz Guimarães, 497 - Apto 05, Jardim Bom Clima, Guarulhos - SP",
-    "captador": "Roque Lacerda",
-    "tipo_negociacao": "Locação",
-    "valor": 1250,
-    "quartos": 1,
-    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/13886/media/kitnet-1-quarto-jardim-bom-clima-guarulhos-sp--cbf744ab--small.jpg",
-    "buscas": 63
-  },
-  "tipologia_mais_buscada_venda": {
-    "tipo": "Apartamento",
-    "bairro": "Macedo",
-    "valor_medio": 275000,
-    "quantidade_imoveis": 3,
-    "buscas": 12
-  },
-  "tipologia_mais_buscada_locacao": {
-    "tipo": "Kitnet",
-    "bairro": "Jardim Bom Clima",
-    "valor_medio": 1217,
-    "quantidade_imoveis": 3,
-    "buscas": 75
-  }
+  "campeao_venda": null,
+  "campeao_locacao": null,
+  "tipologia_mais_buscada_venda": null,
+  "tipologia_mais_buscada_locacao": null
 }
