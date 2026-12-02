@@ -1,12 +1,78 @@
 {
-  "gerado_em": "2026-12-01T03:19:37",
-  "total": 11,
+  "gerado_em": "2026-12-02T05:22:02",
+  "total": 16,
   "imoveis": [
+    {
+      "id": 14105,
+      "codigo": "14105",
+      "titulo_tipo": "Casa 3 quartos",
+      "endereco": "Rua Doutor João Batista Vasques, 81, Vila Sorocabana, Guarulhos - SP",
+      "captador": "Maria Vendramini",
+      "tipo_negociacao": "Venda",
+      "valor": 960000,
+      "quartos": 3,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14105/media/casa-3-quartos-vila-sorocabana-guarulhos-sp--aa6256c9--small.jpg"
+    },
+    {
+      "id": 14104,
+      "codigo": "14104",
+      "titulo_tipo": "Lote / Terreno",
+      "endereco": "Av. Sorata, 100, Jardim Lenize, Guarulhos - SP",
+      "captador": "Wagner Xavier",
+      "tipo_negociacao": "Venda",
+      "valor": 195000,
+      "quartos": null,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14104/media/lote--terreno-jardim-lenize-guarulhos-sp--4f9e4cac--small.jpg"
+    },
+    {
+      "id": 14102,
+      "codigo": "14102",
+      "titulo_tipo": "Kitnet 1 quarto",
+      "endereco": "Rua Mercúrio, 273 - 24, Jardim Bela Vista, Guarulhos - SP",
+      "captador": "Roque Lacerda",
+      "tipo_negociacao": "Locação",
+      "valor": 990,
+      "quartos": 1,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14102/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg"
+    },
+    {
+      "id": 14101,
+      "codigo": "14101",
+      "titulo_tipo": "Chácara / Sítio / Granja 2 quartos",
+      "endereco": "Rua Três, 100, Vila das Rosas, Atibaia - SP",
+      "captador": "Denize Magalhães",
+      "tipo_negociacao": "Venda",
+      "valor": 1273000,
+      "quartos": 2,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14101/media/chacara--sitio--granja-2-quartos-vila-das-rosas-atibaia-sp--628246f6--small.jpg"
+    },
+    {
+      "id": 14100,
+      "codigo": "14100",
+      "titulo_tipo": "Casa 2 quartos",
+      "endereco": "Av. Santana, 177, Jardim Munhoz, Guarulhos - SP",
+      "captador": "Dalva Barros",
+      "tipo_negociacao": "Venda",
+      "valor": 650000,
+      "quartos": 2,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14100/media/casa-2-quartos-jardim-munhoz-guarulhos-sp--e99339d3--small.jpg"
+    },
+    {
+      "id": 14098,
+      "codigo": "14098",
+      "titulo_tipo": "Chácara / Sítio / Granja 5 quartos",
+      "endereco": "Rua João Evangelista Chamadoira, 210, Jardim Kanimar, Atibaia - SP",
+      "captador": "Denize Magalhães",
+      "tipo_negociacao": "Venda",
+      "valor": 890000,
+      "quartos": 5,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14098/media/chacara--sitio--granja-jardim-kanimar-atibaia-sp--91ad27d1--small.jpg"
+    },
     {
       "id": 14097,
       "codigo": "14097",
       "titulo_tipo": "Casa 3 quartos",
-      "endereco": "Rua Serra do Bocaina, 65, Rua Serra do Bocaina, Guarulhos - SP",
+      "endereco": "Rua Serra do Bocaina, 65, Rua Serra do Bocaina, Atibaia - SP",
       "captador": "Denize Magalhães",
       "tipo_negociacao": "Venda",
       "valor": 1500000,
@@ -36,6 +102,17 @@
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14095/media/apartamento-2-quartos-macedo-guarulhos-sp--b308d8a8--small.jpg"
     },
     {
+      "id": 14094,
+      "codigo": "14094",
+      "titulo_tipo": "Salão",
+      "endereco": "Rua Poá, 196, Jardim Santa Clara, Guarulhos - SP",
+      "captador": "Denize Magalhães",
+      "tipo_negociacao": "Locação",
+      "valor": 4000,
+      "quartos": null,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14094/media/salao-jardim-santa-clara-guarulhos-sp--98556556--small.jpg"
+    },
+    {
       "id": 14093,
       "codigo": "14093",
       "titulo_tipo": "Chácara / Sítio / Granja",
@@ -58,48 +135,26 @@
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14092/media/sobrado-3-quartos-taboao-sao-roque-sp--dee97ae1--small.png"
     },
     {
-      "id": 14091,
-      "codigo": "14091",
-      "titulo_tipo": "Apartamento 1 quarto",
-      "endereco": "Rua Dona Antônia, 114 - 1ª andar, Vila das Palmeiras, Guarulhos - SP",
-      "captador": "Maria Vendramini",
-      "tipo_negociacao": "Locação",
-      "valor": 1400,
-      "quartos": 1,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14091/media/apartamento-1-quarto-vila-das-palmeiras-guarulhos-sp--aff0654b--small.jpg"
-    },
-    {
-      "id": 14088,
-      "codigo": "14088",
-      "titulo_tipo": "Sobrado 3 quartos",
-      "endereco": "Rua Engenheiro Joaquim Sampaio Ferraz, 148, Vila Mazzei, São Paulo - SP",
-      "captador": "Eddy Silva",
-      "tipo_negociacao": "Venda",
-      "valor": 680000,
-      "quartos": 3,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14088/media/sobrado-3-quartos-vila-mazzei-sao-paulo-sp--241771a3--small.jpg"
-    },
-    {
-      "id": 14079,
-      "codigo": "14079",
-      "titulo_tipo": "Casa 2 quartos",
-      "endereco": "Rua Rancho Alegre, 87, Vila Nossa Senhora de Fátima, Guarulhos - SP",
-      "captador": "Maria Vendramini",
-      "tipo_negociacao": "Locação",
-      "valor": 3000,
-      "quartos": 2,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14079/media/casa-2-quartos-vila-nossa-senhora-de-fatima-guarulhos-sp--a98dbf66--small.jpg"
-    },
-    {
-      "id": 13824,
-      "codigo": "13824",
+      "id": 14090,
+      "codigo": "14090",
       "titulo_tipo": "Apartamento 2 quartos",
-      "endereco": "Rua Oboe, 132 - Apto 38, Macedo, Guarulhos - SP",
-      "captador": "Daniela Fernandes",
-      "tipo_negociacao": "Venda",
-      "valor": 435000,
+      "endereco": "Rua Cavadas, 1242 - 6º andar, Vila Itapegica, Guarulhos - SP",
+      "captador": "Maria Vendramini",
+      "tipo_negociacao": "Venda,Locação",
+      "valor": null,
       "quartos": 2,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/13824/media/apartamento-2-quartos-macedo-guarulhos-sp--74499fb1--small.jpg"
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14090/media/apartamento-2-quartos-vila-itapegica-guarulhos-sp--26f936be--small.jpg"
+    },
+    {
+      "id": 14089,
+      "codigo": "14089",
+      "titulo_tipo": "Casa 3 quartos",
+      "endereco": "Av. João Palma Aleman, 288, Parque Continental I, Guarulhos - SP",
+      "captador": "Dario Azevedo",
+      "tipo_negociacao": "Venda",
+      "valor": 850000,
+      "quartos": 3,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14089/media/casa-3-quartos-parque-continental-i-guarulhos-sp--d49c4941--small.jpg"
     },
     {
       "id": 3711,
@@ -124,8 +179,42 @@
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/106/media/789c33353630343430333230323130352ccdceac4c364d340100392405ae--small.jpg"
     }
   ],
-  "campeao_venda": null,
-  "campeao_locacao": null,
-  "tipologia_mais_buscada_venda": null,
-  "tipologia_mais_buscada_locacao": null
+  "campeao_venda": {
+    "id": 7,
+    "codigo": "7",
+    "titulo_tipo": "Sobrado 3 quartos",
+    "endereco": "Rua Palma B Artoni, 121, Jardim Testae, Guarulhos - SP",
+    "captador": "Dario Azevedo",
+    "tipo_negociacao": "Venda",
+    "valor": 590000,
+    "quartos": 3,
+    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/7/media/789cb33432333230006223130353c354a3f4bcd29252130038bb05c6--small.jpg",
+    "buscas": 2
+  },
+  "campeao_locacao": {
+    "id": 6988,
+    "codigo": "6988",
+    "titulo_tipo": "Apartamento 1 quarto",
+    "endereco": "Rua Mercúrio, 273 - Apartamento 44, Jardim Santa Maria, Guarulhos - SP",
+    "captador": "Roque Lacerda",
+    "tipo_negociacao": "Locação",
+    "valor": 990,
+    "quartos": 1,
+    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/6988/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg",
+    "buscas": 4
+  },
+  "tipologia_mais_buscada_venda": {
+    "tipo": "Sobrado",
+    "bairro": "Jardim Testae",
+    "valor_medio": 590000,
+    "quantidade_imoveis": 1,
+    "buscas": 2
+  },
+  "tipologia_mais_buscada_locacao": {
+    "tipo": "Apartamento",
+    "bairro": "Jardim Santa Maria",
+    "valor_medio": 990,
+    "quantidade_imoveis": 1,
+    "buscas": 4
+  }
 }
