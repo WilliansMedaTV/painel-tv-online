@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-02T05:22:02",
+  "gerado_em": "2026-12-02T10:24:58",
   "total": 16,
   "imoveis": [
     {
@@ -140,8 +140,8 @@
       "titulo_tipo": "Apartamento 2 quartos",
       "endereco": "Rua Cavadas, 1242 - 6º andar, Vila Itapegica, Guarulhos - SP",
       "captador": "Maria Vendramini",
-      "tipo_negociacao": "Venda,Locação",
-      "valor": null,
+      "tipo_negociacao": "Venda",
+      "valor": 570000,
       "quartos": 2,
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14090/media/apartamento-2-quartos-vila-itapegica-guarulhos-sp--26f936be--small.jpg"
     },
@@ -211,10 +211,10 @@
     "buscas": 2
   },
   "tipologia_mais_buscada_locacao": {
-    "tipo": "Apartamento",
-    "bairro": "Jardim Santa Maria",
-    "valor_medio": 990,
-    "quantidade_imoveis": 1,
-    "buscas": 4
+    "tipo": "Kitnet",
+    "bairro": "Jardim Bom Clima",
+    "valor_medio": 1225,
+    "quantidade_imoveis": 2,
+    "buscas": 6
   }
 }
