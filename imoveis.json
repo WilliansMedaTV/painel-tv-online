@@ -1,7 +1,40 @@
 {
-  "gerado_em": "2026-12-02T10:24:58",
-  "total": 16,
+  "gerado_em": "2026-12-03T10:00:23",
+  "total": 17,
   "imoveis": [
+    {
+      "id": 14108,
+      "codigo": "14108",
+      "titulo_tipo": "Casa 5 quartos",
+      "endereco": "Av. Pedro de Souza Lopes, 348, Vila Galvão, Guarulhos - SP",
+      "captador": "Polyana Ferreira",
+      "tipo_negociacao": "Locação",
+      "valor": 4000,
+      "quartos": 5,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14108/media/casa-5-quartos-vila-galvao-guarulhos-sp--c6522c40--small.jpg"
+    },
+    {
+      "id": 14107,
+      "codigo": "14107",
+      "titulo_tipo": "Apartamento 3 quartos",
+      "endereco": "Rua das Adálias, 261 - 403, Centro, Guarulhos - SP",
+      "captador": "Andrea Marques",
+      "tipo_negociacao": "Venda",
+      "valor": 1500000,
+      "quartos": 3,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14107/media/apartamento-4-quartos-centro-guarulhos-sp--c8c61829--small.jpg"
+    },
+    {
+      "id": 14106,
+      "codigo": "14106",
+      "titulo_tipo": "Apartamento 1 quarto",
+      "endereco": "Rua do Rosário, 75 - 51, Vila Camargos, Guarulhos - SP",
+      "captador": "Andrea Marques",
+      "tipo_negociacao": "Venda",
+      "valor": 270000,
+      "quartos": 1,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14106/media/apartamento-1-quarto-vila-camargos-guarulhos-sp--fbffeb8a--small.jpg"
+    },
     {
       "id": 14105,
       "codigo": "14105",
@@ -53,7 +86,7 @@
       "endereco": "Av. Santana, 177, Jardim Munhoz, Guarulhos - SP",
       "captador": "Dalva Barros",
       "tipo_negociacao": "Venda",
-      "valor": 650000,
+      "valor": 700000,
       "quartos": 2,
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14100/media/casa-2-quartos-jardim-munhoz-guarulhos-sp--e99339d3--small.jpg"
     },
@@ -113,28 +146,6 @@
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14094/media/salao-jardim-santa-clara-guarulhos-sp--98556556--small.jpg"
     },
     {
-      "id": 14093,
-      "codigo": "14093",
-      "titulo_tipo": "Chácara / Sítio / Granja",
-      "endereco": "Estr. de Servidão, 0, Mairiporã, Mairiporã - SP",
-      "captador": "Willians Meda",
-      "tipo_negociacao": "Venda",
-      "valor": 1000000,
-      "quartos": null,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14093/media/chacara--sitio--granja-mairipora-mairipora-sp--cdc148b0--small.jpg"
-    },
-    {
-      "id": 14092,
-      "codigo": "14092",
-      "titulo_tipo": "Sobrado 3 quartos",
-      "endereco": "Estrada dos Mendes, 401 - CASA 10, Taboão, São Roque - SP",
-      "captador": "Polyana Ferreira",
-      "tipo_negociacao": "Locação",
-      "valor": 3100,
-      "quartos": 3,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14092/media/sobrado-3-quartos-taboao-sao-roque-sp--dee97ae1--small.png"
-    },
-    {
       "id": 14090,
       "codigo": "14090",
       "titulo_tipo": "Apartamento 2 quartos",
@@ -180,41 +191,41 @@
     }
   ],
   "campeao_venda": {
-    "id": 7,
-    "codigo": "7",
-    "titulo_tipo": "Sobrado 3 quartos",
-    "endereco": "Rua Palma B Artoni, 121, Jardim Testae, Guarulhos - SP",
-    "captador": "Dario Azevedo",
+    "id": 14027,
+    "codigo": "14027",
+    "titulo_tipo": "Chácara / Sítio / Granja 3 quartos",
+    "endereco": "Estrada Municipal de Itu, 484, Taquaral, Itu - SP",
+    "captador": "Denize Magalhães",
     "tipo_negociacao": "Venda",
-    "valor": 590000,
+    "valor": 1100000,
     "quartos": 3,
-    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/7/media/789cb33432333230006223130353c354a3f4bcd29252130038bb05c6--small.jpg",
-    "buscas": 2
+    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14027/media/chacara--sitio--granja-3-quartos-taquaral-itu-sp--4491d400--small.jpg",
+    "buscas": 3
   },
   "campeao_locacao": {
-    "id": 6988,
-    "codigo": "6988",
-    "titulo_tipo": "Apartamento 1 quarto",
-    "endereco": "Rua Mercúrio, 273 - Apartamento 44, Jardim Santa Maria, Guarulhos - SP",
+    "id": 13886,
+    "codigo": "13886",
+    "titulo_tipo": "Kitnet 1 quarto",
+    "endereco": "Rua Professor Vasco de Queiroz Guimarães, 497 - Apto 05, Jardim Bom Clima, Guarulhos - SP",
     "captador": "Roque Lacerda",
     "tipo_negociacao": "Locação",
-    "valor": 990,
+    "valor": 1250,
     "quartos": 1,
-    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/6988/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg",
-    "buscas": 4
+    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/13886/media/kitnet-1-quarto-jardim-bom-clima-guarulhos-sp--cbf744ab--small.jpg",
+    "buscas": 9
   },
   "tipologia_mais_buscada_venda": {
-    "tipo": "Sobrado",
-    "bairro": "Jardim Testae",
-    "valor_medio": 590000,
-    "quantidade_imoveis": 1,
-    "buscas": 2
+    "tipo": "Casa",
+    "bairro": "Ponte Grande",
+    "valor_medio": 845000,
+    "quantidade_imoveis": 2,
+    "buscas": 4
   },
   "tipologia_mais_buscada_locacao": {
     "tipo": "Kitnet",
     "bairro": "Jardim Bom Clima",
     "valor_medio": 1225,
-    "quantidade_imoveis": 2,
-    "buscas": 6
+    "quantidade_imoveis": 4,
+    "buscas": 16
   }
 }
