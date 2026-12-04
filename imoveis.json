@@ -1,17 +1,105 @@
 {
-  "gerado_em": "2026-12-03T14:40:41",
-  "total": 18,
+  "gerado_em": "2026-12-04T16:30:40",
+  "total": 26,
   "imoveis": [
     {
-      "id": 14109,
-      "codigo": "14109",
+      "id": 14121,
+      "codigo": "14121",
+      "titulo_tipo": "Lote / Terreno",
+      "endereco": "Rua Jacareí, 170, Vila Rosália, Guarulhos - SP",
+      "captador": "Andrea Marques",
+      "tipo_negociacao": "Venda",
+      "valor": 790000,
+      "quartos": null,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14121/media/lote--terreno-vila-rosalia-guarulhos-sp--51a54fde--small.jpg"
+    },
+    {
+      "id": 14120,
+      "codigo": "14120",
       "titulo_tipo": "Apartamento 2 quartos",
-      "endereco": "Avenida Guarulhos, 2845, Ponte Grande, Guarulhos - SP",
+      "endereco": "Rua Brasilândia, 311 - C045, Vila Bremen, Guarulhos - SP",
       "captador": "Maria Vendramini",
       "tipo_negociacao": "Locação",
-      "valor": 2200,
+      "valor": 2090,
       "quartos": 2,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14109/media/apartamento-2-quartos-ponte-grande-guarulhos-sp--08cf9ff6--small.jpg"
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14120/media/apartamento-vila-bremen-guarulhos-sp--8419c9e7--small.jpg"
+    },
+    {
+      "id": 14119,
+      "codigo": "14119",
+      "titulo_tipo": "Sobrado 3 quartos",
+      "endereco": "Rua Brigadeiro Lima e Silva, 585, Jardim Vila Galvão, Guarulhos - SP",
+      "captador": "Wagner Xavier",
+      "tipo_negociacao": "Venda",
+      "valor": 590000,
+      "quartos": 3,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14119/media/sobrado-3-quartos-jardim-vila-galvao-guarulhos-sp--6340cd6b--small.jpg"
+    },
+    {
+      "id": 14117,
+      "codigo": "14117",
+      "titulo_tipo": "Chácara / Sítio / Granja 4 quartos",
+      "endereco": "Rodovia Vereador Albino Rodrigues Neves km 49, 100, Santa Isabel, Santa Isabel, Sao Paulo - SP",
+      "captador": "Wagner Xavier",
+      "tipo_negociacao": "Locação",
+      "valor": 9000,
+      "quartos": 4,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14117/media/chacara--sitio--granja-4-quartos-santa-isabel-santa-isabel-sao-paulo-sp--2868d430--small.jpg"
+    },
+    {
+      "id": 14116,
+      "codigo": "14116",
+      "titulo_tipo": "Sobrado 3 quartos",
+      "endereco": "Rua Soldado Abílio Fernandes dos Santos, 140, Ponte Grande, Guarulhos - SP",
+      "captador": "Andrea Marques",
+      "tipo_negociacao": "Venda",
+      "valor": 695000,
+      "quartos": 3,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14116/media/sobrado-3-quartos-ponte-grande-guarulhos-sp--5c58282c--small.jpg"
+    },
+    {
+      "id": 14115,
+      "codigo": "14115",
+      "titulo_tipo": "Apartamento 3 quartos",
+      "endereco": "Travessa São Fidélis, 140 - 153, Vila Rosalia, Guarulhos - SP",
+      "captador": "Andrea Marques",
+      "tipo_negociacao": "Venda,Locação",
+      "valor": null,
+      "quartos": 3,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14115/media/apartamento-3-quartos-vila-rosalia-guarulhos-sp--4bebfc79--small.jpg"
+    },
+    {
+      "id": 14114,
+      "codigo": "14114",
+      "titulo_tipo": "Galpão",
+      "endereco": "Av. Patos, 686, Cidade Industrial Satélite de São Paulo, Guarulhos - SP",
+      "captador": "Denize Magalhães",
+      "tipo_negociacao": "Locação",
+      "valor": 25000,
+      "quartos": null,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14114/media/galpao-cidade-industrial-satelite-de-sao-paulo-guarulhos-sp--026517d1--small.jpg"
+    },
+    {
+      "id": 14113,
+      "codigo": "14113",
+      "titulo_tipo": "Casa 3 quartos",
+      "endereco": "Rua Tranquilo Luiz Rosa, 400, Recreio Maristela, Atibaia - SP",
+      "captador": "Denize Magalhães",
+      "tipo_negociacao": "Venda",
+      "valor": 770000,
+      "quartos": 3,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14113/media/casa-3-quartos-recreio-maristela-atibaia-sp--c8333c75--small.jpg"
+    },
+    {
+      "id": 14112,
+      "codigo": "14112",
+      "titulo_tipo": "Casa 3 quartos",
+      "endereco": "Rua Capri, 165 - B, Guaxinduva, Atibaia - SP",
+      "captador": "Denize Magalhães",
+      "tipo_negociacao": "Venda",
+      "valor": 680000,
+      "quartos": 3,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14112/media/casa-3-quartos-guaxinduva-atibaia-sp--95c5bfd8--small.jpg"
     },
     {
       "id": 14108,
@@ -36,17 +124,6 @@
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14107/media/apartamento-4-quartos-centro-guarulhos-sp--c8c61829--small.jpg"
     },
     {
-      "id": 14106,
-      "codigo": "14106",
-      "titulo_tipo": "Apartamento 1 quarto",
-      "endereco": "Rua do Rosário, 75 - 51, Vila Camargos, Guarulhos - SP",
-      "captador": "Andrea Marques",
-      "tipo_negociacao": "Venda",
-      "valor": 270000,
-      "quartos": 1,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14106/media/apartamento-1-quarto-vila-camargos-guarulhos-sp--fbffeb8a--small.jpg"
-    },
-    {
       "id": 14105,
       "codigo": "14105",
       "titulo_tipo": "Casa 3 quartos",
@@ -67,6 +144,17 @@
       "valor": 195000,
       "quartos": null,
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14104/media/lote--terreno-jardim-lenize-guarulhos-sp--4f9e4cac--small.jpg"
+    },
+    {
+      "id": 14103,
+      "codigo": "14103",
+      "titulo_tipo": "Lote / Terreno",
+      "endereco": "Rua das orquídeas, 55 - Residencial Pararanga, 100, Estância Santa Maria do Laranjal, Atibaia - SP",
+      "captador": "Denize Magalhães",
+      "tipo_negociacao": "Venda",
+      "valor": 377000,
+      "quartos": null,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14103/media/lote--terreno-estancia-santa-maria-do-laranjal-atibaia-sp--daaf3138--small.jpg"
     },
     {
       "id": 14102,
@@ -187,7 +275,7 @@
       "tipo_negociacao": "Locação",
       "valor": 8000,
       "quartos": null,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/3711/media/789c333231373232323332303231303534ceae482c2fcf32000038c005c7--small.jpg"
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/3711/media/loja-parque-renato-maia-guarulhos-sp--2c2b673d--small.jpg"
     },
     {
       "id": 106,
@@ -202,34 +290,34 @@
     }
   ],
   "campeao_venda": {
-    "id": 14027,
-    "codigo": "14027",
-    "titulo_tipo": "Chácara / Sítio / Granja 3 quartos",
-    "endereco": "Estrada Municipal de Itu, 484, Taquaral, Itu - SP",
-    "captador": "Denize Magalhães",
+    "id": 14106,
+    "codigo": "14106",
+    "titulo_tipo": "Apartamento 1 quarto",
+    "endereco": "Rua do Rosário, 75 - 51, Vila Camargos, Guarulhos - SP",
+    "captador": "Andrea Marques",
     "tipo_negociacao": "Venda",
-    "valor": 1100000,
-    "quartos": 3,
-    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14027/media/chacara--sitio--granja-3-quartos-taquaral-itu-sp--4491d400--small.jpg",
-    "buscas": 3
+    "valor": 270000,
+    "quartos": 1,
+    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14106/media/apartamento-1-quarto-vila-camargos-guarulhos-sp--fbffeb8a--small.jpg",
+    "buscas": 4
   },
   "campeao_locacao": {
-    "id": 13886,
-    "codigo": "13886",
-    "titulo_tipo": "Kitnet 1 quarto",
-    "endereco": "Rua Professor Vasco de Queiroz Guimarães, 497 - Apto 05, Jardim Bom Clima, Guarulhos - SP",
+    "id": 6988,
+    "codigo": "6988",
+    "titulo_tipo": "Apartamento 1 quarto",
+    "endereco": "Rua Mercúrio, 273 - Apartamento 44, Jardim Santa Maria, Guarulhos - SP",
     "captador": "Roque Lacerda",
     "tipo_negociacao": "Locação",
-    "valor": 1250,
+    "valor": 990,
     "quartos": 1,
-    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/13886/media/kitnet-1-quarto-jardim-bom-clima-guarulhos-sp--cbf744ab--small.jpg",
-    "buscas": 9
+    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/6988/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg",
+    "buscas": 12
   },
   "tipologia_mais_buscada_venda": {
-    "tipo": "Casa",
-    "bairro": "Ponte Grande",
-    "valor_medio": 845000,
-    "quantidade_imoveis": 2,
+    "tipo": "Apartamento",
+    "bairro": "Vila Camargos",
+    "valor_medio": 270000,
+    "quantidade_imoveis": 1,
     "buscas": 4
   },
   "tipologia_mais_buscada_locacao": {
@@ -237,6 +325,6 @@
     "bairro": "Jardim Bom Clima",
     "valor_medio": 1225,
     "quantidade_imoveis": 4,
-    "buscas": 16
+    "buscas": 19
   }
 }
