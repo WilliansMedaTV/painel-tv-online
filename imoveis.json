@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-04T19:55:06",
-  "total": 26,
+  "gerado_em": "2026-12-05T16:00:31",
+  "total": 24,
   "imoveis": [
     {
       "id": 14121,
@@ -223,17 +223,6 @@
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14096/media/apartamento-2-quartos-jardim-las-vegas-guarulhos-sp--20ac0ca7--small.jpg"
     },
     {
-      "id": 14095,
-      "codigo": "14095",
-      "titulo_tipo": "Apartamento 2 quartos",
-      "endereco": "Avenida Monteiro Lobato, 828 - Apto 670, Macedo, Guarulhos - SP",
-      "captador": "Willians Meda",
-      "tipo_negociacao": "Venda",
-      "valor": 447000,
-      "quartos": 2,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14095/media/apartamento-2-quartos-macedo-guarulhos-sp--b308d8a8--small.jpg"
-    },
-    {
       "id": 14094,
       "codigo": "14094",
       "titulo_tipo": "Salão",
@@ -265,17 +254,6 @@
       "valor": 850000,
       "quartos": 3,
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14089/media/casa-3-quartos-parque-continental-i-guarulhos-sp--d49c4941--small.jpg"
-    },
-    {
-      "id": 3711,
-      "codigo": "3711",
-      "titulo_tipo": "Loja",
-      "endereco": "Avenida Doutor Renato de Andrade Maia, 1028 - -, Parque Renato Maia, Guarulhos - SP",
-      "captador": "Andrea Marques",
-      "tipo_negociacao": "Locação",
-      "valor": 8000,
-      "quartos": null,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/3711/media/loja-parque-renato-maia-guarulhos-sp--2c2b673d--small.jpg"
     },
     {
       "id": 106,
