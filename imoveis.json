@@ -1,7 +1,29 @@
 {
-  "gerado_em": "2026-12-06T19:32:25",
-  "total": 24,
+  "gerado_em": "2026-12-07T21:10:26",
+  "total": 27,
   "imoveis": [
+    {
+      "id": 14123,
+      "codigo": "14123",
+      "titulo_tipo": "Galpão",
+      "endereco": "Rua João Assunção, 234, Parque São Miguel, Guarulhos - SP",
+      "captador": "Maria Vendramini",
+      "tipo_negociacao": "Locação",
+      "valor": 22000,
+      "quartos": null,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14123/media/galpao-parque-sao-miguel-guarulhos-sp--61b3b9fb--small.jpg"
+    },
+    {
+      "id": 14122,
+      "codigo": "14122",
+      "titulo_tipo": "Apartamento 2 quartos",
+      "endereco": "Avenida Benjamin Harris Hunicutt, 430 - Apto 51, Portal dos Gramados, Guarulhos - SP",
+      "captador": "Maria Vendramini",
+      "tipo_negociacao": "Venda",
+      "valor": 370000,
+      "quartos": 2,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14122/media/apartamento-2-quartos-portal-dos-gramados-guarulhos-sp--31d86425--small.jpg"
+    },
     {
       "id": 14121,
       "codigo": "14121",
@@ -34,6 +56,17 @@
       "valor": 590000,
       "quartos": 3,
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14119/media/sobrado-3-quartos-jardim-vila-galvao-guarulhos-sp--6340cd6b--small.jpg"
+    },
+    {
+      "id": 14118,
+      "codigo": "14118",
+      "titulo_tipo": "Apartamento 3 quartos",
+      "endereco": "Av. Santa Inês, 815 - 194, Parque Mandaqui, São Paulo - SP",
+      "captador": "Eddy Silva",
+      "tipo_negociacao": "Venda",
+      "valor": 720000,
+      "quartos": 3,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14118/media/apartamento-3-quartos-parque-mandaqui-sao-paulo-sp--301d570f--small.jpg"
     },
     {
       "id": 14117,
@@ -277,26 +310,26 @@
     "valor": 270000,
     "quartos": 1,
     "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14106/media/apartamento-1-quarto-vila-camargos-guarulhos-sp--fbffeb8a--small.jpg",
-    "buscas": 4
+    "buscas": 7
   },
   "campeao_locacao": {
-    "id": 6988,
-    "codigo": "6988",
-    "titulo_tipo": "Apartamento 1 quarto",
-    "endereco": "Rua Mercúrio, 273 - Apartamento 44, Jardim Santa Maria, Guarulhos - SP",
-    "captador": "Roque Lacerda",
+    "id": 14079,
+    "codigo": "14079",
+    "titulo_tipo": "Casa 2 quartos",
+    "endereco": "Rua Rancho Alegre, 87, Vila Nossa Senhora de Fátima, Guarulhos - SP",
+    "captador": "Maria Vendramini",
     "tipo_negociacao": "Locação",
-    "valor": 990,
-    "quartos": 1,
-    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/6988/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg",
-    "buscas": 12
+    "valor": 3000,
+    "quartos": 2,
+    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14079/media/casa-2-quartos-vila-nossa-senhora-de-fatima-guarulhos-sp--a98dbf66--small.jpg",
+    "buscas": 14
   },
   "tipologia_mais_buscada_venda": {
     "tipo": "Apartamento",
     "bairro": "Vila Camargos",
     "valor_medio": 270000,
     "quantidade_imoveis": 1,
-    "buscas": 4
+    "buscas": 7
   },
   "tipologia_mais_buscada_locacao": {
     "tipo": "Kitnet",
