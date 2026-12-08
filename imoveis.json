@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-07T21:10:26",
-  "total": 27,
+  "gerado_em": "2026-12-08T01:44:13",
+  "total": 24,
   "imoveis": [
     {
       "id": 14123,
@@ -234,28 +234,6 @@
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14098/media/chacara--sitio--granja-jardim-kanimar-atibaia-sp--91ad27d1--small.jpg"
     },
     {
-      "id": 14097,
-      "codigo": "14097",
-      "titulo_tipo": "Casa 3 quartos",
-      "endereco": "Rua Serra do Bocaina, 65, Rua Serra do Bocaina, Atibaia - SP",
-      "captador": "Denize Magalhães",
-      "tipo_negociacao": "Venda",
-      "valor": 1500000,
-      "quartos": 3,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14097/media/casa-3-quartos-rua-serra-do-bocaina-guarulhos-sp--a189de75--small.jpg"
-    },
-    {
-      "id": 14096,
-      "codigo": "14096",
-      "titulo_tipo": "Apartamento 2 quartos",
-      "endereco": "Rua Vicenzo Paciulo, 277 - apt 196, Jardim Las Vegas, Guarulhos - SP",
-      "captador": "Dalva Barros",
-      "tipo_negociacao": "Venda",
-      "valor": 310000,
-      "quartos": 2,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14096/media/apartamento-2-quartos-jardim-las-vegas-guarulhos-sp--20ac0ca7--small.jpg"
-    },
-    {
       "id": 14094,
       "codigo": "14094",
       "titulo_tipo": "Salão",
@@ -287,17 +265,6 @@
       "valor": 850000,
       "quartos": 3,
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14089/media/casa-3-quartos-parque-continental-i-guarulhos-sp--d49c4941--small.jpg"
-    },
-    {
-      "id": 106,
-      "codigo": "106",
-      "titulo_tipo": "Loja",
-      "endereco": "Avenida Papa João XXIII, 350 - loja 3, Cidade Maia, Guarulhos - SP",
-      "captador": "Dalva Barros",
-      "tipo_negociacao": "Locação",
-      "valor": 6000,
-      "quartos": null,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/106/media/789c33353630343430333230323130352ccdceac4c364d340100392405ae--small.jpg"
     }
   ],
   "campeao_venda": {
