@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-08T01:44:13",
+  "gerado_em": "2026-12-08T19:09:19",
   "total": 24,
   "imoveis": [
     {
@@ -277,7 +277,7 @@
     "valor": 270000,
     "quartos": 1,
     "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14106/media/apartamento-1-quarto-vila-camargos-guarulhos-sp--fbffeb8a--small.jpg",
-    "buscas": 7
+    "buscas": 8
   },
   "campeao_locacao": {
     "id": 14079,
@@ -289,14 +289,14 @@
     "valor": 3000,
     "quartos": 2,
     "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14079/media/casa-2-quartos-vila-nossa-senhora-de-fatima-guarulhos-sp--a98dbf66--small.jpg",
-    "buscas": 14
+    "buscas": 16
   },
   "tipologia_mais_buscada_venda": {
     "tipo": "Apartamento",
     "bairro": "Vila Camargos",
     "valor_medio": 270000,
     "quantidade_imoveis": 1,
-    "buscas": 7
+    "buscas": 8
   },
   "tipologia_mais_buscada_locacao": {
     "tipo": "Kitnet",
