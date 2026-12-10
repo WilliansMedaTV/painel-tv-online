@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-09T22:12:02",
-  "total": 18,
+  "gerado_em": "2026-12-10T03:00:55",
+  "total": 16,
   "imoveis": [
     {
       "id": 14124,
@@ -166,28 +166,6 @@
       "valor": 270000,
       "quartos": 2,
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14110/media/apartamento-2-quartos-cocaia-guarulhos-sp--11b1cc88--small.jpg"
-    },
-    {
-      "id": 14108,
-      "codigo": "14108",
-      "titulo_tipo": "Casa 5 quartos",
-      "endereco": "Av. Pedro de Souza Lopes, 348, Vila Galvão, Guarulhos - SP",
-      "captador": "Polyana Ferreira",
-      "tipo_negociacao": "Locação",
-      "valor": 4000,
-      "quartos": 5,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14108/media/casa-5-quartos-vila-galvao-guarulhos-sp--c6522c40--small.jpg"
-    },
-    {
-      "id": 14107,
-      "codigo": "14107",
-      "titulo_tipo": "Apartamento 3 quartos",
-      "endereco": "Rua das Adálias, 261 - 403, Centro, Guarulhos - SP",
-      "captador": "Andrea Marques",
-      "tipo_negociacao": "Venda",
-      "valor": 1500000,
-      "quartos": 3,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14107/media/apartamento-4-quartos-centro-guarulhos-sp--c8c61829--small.jpg"
     },
     {
       "id": 14103,
