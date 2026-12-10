@@ -1,7 +1,18 @@
 {
-  "gerado_em": "2026-12-08T22:31:14",
-  "total": 24,
+  "gerado_em": "2026-12-09T22:12:02",
+  "total": 18,
   "imoveis": [
+    {
+      "id": 14124,
+      "codigo": "14124",
+      "titulo_tipo": "Sobrado 3 quartos",
+      "endereco": "Rua Vinte e Quatro de Outubro, 293, Vila Maranduba, Guarulhos - SP",
+      "captador": "Wagner Xavier",
+      "tipo_negociacao": "Venda",
+      "valor": 1500000,
+      "quartos": 3,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14124/media/sobrado-3-quartos-vila-maranduba-guarulhos-sp--35c94e36--small.jpg"
+    },
     {
       "id": 14123,
       "codigo": "14123",
@@ -135,6 +146,28 @@
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14112/media/casa-3-quartos-guaxinduva-atibaia-sp--95c5bfd8--small.jpg"
     },
     {
+      "id": 14111,
+      "codigo": "14111",
+      "titulo_tipo": "Apartamento 1 quarto",
+      "endereco": "Rua Maria Zintl, 297 - 408, Cocaia, Guarulhos - SP",
+      "captador": "Eduardo Brunet",
+      "tipo_negociacao": "Locação",
+      "valor": 1600,
+      "quartos": 1,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14111/media/apartamento-1-quarto-cocaia-guarulhos-sp--cb380725--small.jpg"
+    },
+    {
+      "id": 14110,
+      "codigo": "14110",
+      "titulo_tipo": "Apartamento 2 quartos",
+      "endereco": "Rua Maria Zintl, 261 - 302, Cocaia, Guarulhos - SP",
+      "captador": "Clayton Pereira",
+      "tipo_negociacao": "Venda",
+      "valor": 270000,
+      "quartos": 2,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14110/media/apartamento-2-quartos-cocaia-guarulhos-sp--11b1cc88--small.jpg"
+    },
+    {
       "id": 14108,
       "codigo": "14108",
       "titulo_tipo": "Casa 5 quartos",
@@ -157,28 +190,6 @@
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14107/media/apartamento-4-quartos-centro-guarulhos-sp--c8c61829--small.jpg"
     },
     {
-      "id": 14105,
-      "codigo": "14105",
-      "titulo_tipo": "Casa 3 quartos",
-      "endereco": "Rua Doutor João Batista Vasques, 81, Vila Sorocabana, Guarulhos - SP",
-      "captador": "Maria Vendramini",
-      "tipo_negociacao": "Venda",
-      "valor": 960000,
-      "quartos": 3,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14105/media/casa-3-quartos-vila-sorocabana-guarulhos-sp--aa6256c9--small.jpg"
-    },
-    {
-      "id": 14104,
-      "codigo": "14104",
-      "titulo_tipo": "Lote / Terreno",
-      "endereco": "Av. Sorata, 100, Jardim Lenize, Guarulhos - SP",
-      "captador": "Wagner Xavier",
-      "tipo_negociacao": "Venda",
-      "valor": 195000,
-      "quartos": null,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14104/media/lote--terreno-jardim-lenize-guarulhos-sp--4f9e4cac--small.jpg"
-    },
-    {
       "id": 14103,
       "codigo": "14103",
       "titulo_tipo": "Lote / Terreno",
@@ -188,83 +199,6 @@
       "valor": 377000,
       "quartos": null,
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14103/media/lote--terreno-estancia-santa-maria-do-laranjal-atibaia-sp--daaf3138--small.jpg"
-    },
-    {
-      "id": 14102,
-      "codigo": "14102",
-      "titulo_tipo": "Kitnet 1 quarto",
-      "endereco": "Rua Mercúrio, 273 - 24, Jardim Bela Vista, Guarulhos - SP",
-      "captador": "Roque Lacerda",
-      "tipo_negociacao": "Locação",
-      "valor": 990,
-      "quartos": 1,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14102/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg"
-    },
-    {
-      "id": 14101,
-      "codigo": "14101",
-      "titulo_tipo": "Chácara / Sítio / Granja 2 quartos",
-      "endereco": "Rua Três, 100, Vila das Rosas, Atibaia - SP",
-      "captador": "Denize Magalhães",
-      "tipo_negociacao": "Venda",
-      "valor": 1273000,
-      "quartos": 2,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14101/media/chacara--sitio--granja-2-quartos-vila-das-rosas-atibaia-sp--628246f6--small.jpg"
-    },
-    {
-      "id": 14100,
-      "codigo": "14100",
-      "titulo_tipo": "Casa 2 quartos",
-      "endereco": "Av. Santana, 177, Jardim Munhoz, Guarulhos - SP",
-      "captador": "Dalva Barros",
-      "tipo_negociacao": "Venda",
-      "valor": 700000,
-      "quartos": 2,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14100/media/casa-2-quartos-jardim-munhoz-guarulhos-sp--e99339d3--small.jpg"
-    },
-    {
-      "id": 14098,
-      "codigo": "14098",
-      "titulo_tipo": "Chácara / Sítio / Granja 5 quartos",
-      "endereco": "Rua João Evangelista Chamadoira, 210, Jardim Kanimar, Atibaia - SP",
-      "captador": "Denize Magalhães",
-      "tipo_negociacao": "Venda",
-      "valor": 890000,
-      "quartos": 5,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14098/media/chacara--sitio--granja-jardim-kanimar-atibaia-sp--91ad27d1--small.jpg"
-    },
-    {
-      "id": 14094,
-      "codigo": "14094",
-      "titulo_tipo": "Salão",
-      "endereco": "Rua Poá, 196, Jardim Santa Clara, Guarulhos - SP",
-      "captador": "Denize Magalhães",
-      "tipo_negociacao": "Locação",
-      "valor": 4000,
-      "quartos": null,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14094/media/salao-jardim-santa-clara-guarulhos-sp--98556556--small.jpg"
-    },
-    {
-      "id": 14090,
-      "codigo": "14090",
-      "titulo_tipo": "Apartamento 2 quartos",
-      "endereco": "Rua Cavadas, 1242 - 6º andar, Vila Itapegica, Guarulhos - SP",
-      "captador": "Maria Vendramini",
-      "tipo_negociacao": "Venda",
-      "valor": 570000,
-      "quartos": 2,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14090/media/apartamento-2-quartos-vila-itapegica-guarulhos-sp--26f936be--small.jpg"
-    },
-    {
-      "id": 14089,
-      "codigo": "14089",
-      "titulo_tipo": "Casa 3 quartos",
-      "endereco": "Av. João Palma Aleman, 288, Parque Continental I, Guarulhos - SP",
-      "captador": "Dario Azevedo",
-      "tipo_negociacao": "Venda",
-      "valor": 850000,
-      "quartos": 3,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14089/media/casa-3-quartos-parque-continental-i-guarulhos-sp--d49c4941--small.jpg"
     }
   ],
   "campeao_venda": {
@@ -289,7 +223,7 @@
     "valor": 3000,
     "quartos": 2,
     "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14079/media/casa-2-quartos-vila-nossa-senhora-de-fatima-guarulhos-sp--a98dbf66--small.jpg",
-    "buscas": 16
+    "buscas": 20
   },
   "tipologia_mais_buscada_venda": {
     "tipo": "Apartamento",
@@ -301,8 +235,8 @@
   "tipologia_mais_buscada_locacao": {
     "tipo": "Kitnet",
     "bairro": "Jardim Bom Clima",
-    "valor_medio": 1225,
-    "quantidade_imoveis": 4,
-    "buscas": 19
+    "valor_medio": 1220,
+    "quantidade_imoveis": 5,
+    "buscas": 30
   }
 }
