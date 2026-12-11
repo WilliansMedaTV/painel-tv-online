@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-10T03:00:55",
-  "total": 16,
+  "gerado_em": "2026-12-11T00:59:42",
+  "total": 15,
   "imoveis": [
     {
       "id": 14124,
@@ -91,28 +91,6 @@
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14117/media/chacara--sitio--granja-4-quartos-santa-isabel-santa-isabel-sao-paulo-sp--2868d430--small.jpg"
     },
     {
-      "id": 14116,
-      "codigo": "14116",
-      "titulo_tipo": "Sobrado 3 quartos",
-      "endereco": "Rua Soldado Abílio Fernandes dos Santos, 140, Ponte Grande, Guarulhos - SP",
-      "captador": "Andrea Marques",
-      "tipo_negociacao": "Venda",
-      "valor": 695000,
-      "quartos": 3,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14116/media/sobrado-3-quartos-ponte-grande-guarulhos-sp--5c58282c--small.jpg"
-    },
-    {
-      "id": 14115,
-      "codigo": "14115",
-      "titulo_tipo": "Apartamento 3 quartos",
-      "endereco": "Travessa São Fidélis, 140 - 153, Vila Rosalia, Guarulhos - SP",
-      "captador": "Andrea Marques",
-      "tipo_negociacao": "Venda,Locação",
-      "valor": null,
-      "quartos": 3,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14115/media/apartamento-3-quartos-vila-rosalia-guarulhos-sp--4bebfc79--small.jpg"
-    },
-    {
       "id": 14114,
       "codigo": "14114",
       "titulo_tipo": "Galpão",
@@ -177,6 +155,17 @@
       "valor": 377000,
       "quartos": null,
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14103/media/lote--terreno-estancia-santa-maria-do-laranjal-atibaia-sp--daaf3138--small.jpg"
+    },
+    {
+      "id": 13350,
+      "codigo": "13350",
+      "titulo_tipo": "Prédio",
+      "endereco": "Rua Juramento, 187 - Entrada também pela Jequitaí, 124, Cidade Parque Brasília, Guarulhos - SP",
+      "captador": "Willians Meda",
+      "tipo_negociacao": "Venda",
+      "valor": 9000000,
+      "quartos": null,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/13350/media/789cb3343037b130303332303231b030342fb44ccd35b54c0600375b0558--small.jpg"
     }
   ],
   "campeao_venda": {
@@ -192,16 +181,16 @@
     "buscas": 8
   },
   "campeao_locacao": {
-    "id": 14079,
-    "codigo": "14079",
-    "titulo_tipo": "Casa 2 quartos",
-    "endereco": "Rua Rancho Alegre, 87, Vila Nossa Senhora de Fátima, Guarulhos - SP",
-    "captador": "Maria Vendramini",
+    "id": 13886,
+    "codigo": "13886",
+    "titulo_tipo": "Kitnet 1 quarto",
+    "endereco": "Rua Professor Vasco de Queiroz Guimarães, 497 - Apto 05, Jardim Bom Clima, Guarulhos - SP",
+    "captador": "Roque Lacerda",
     "tipo_negociacao": "Locação",
-    "valor": 3000,
-    "quartos": 2,
-    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14079/media/casa-2-quartos-vila-nossa-senhora-de-fatima-guarulhos-sp--a98dbf66--small.jpg",
-    "buscas": 20
+    "valor": 1250,
+    "quartos": 1,
+    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/13886/media/kitnet-1-quarto-jardim-bom-clima-guarulhos-sp--cbf744ab--small.jpg",
+    "buscas": 21
   },
   "tipologia_mais_buscada_venda": {
     "tipo": "Apartamento",
@@ -215,6 +204,6 @@
     "bairro": "Jardim Bom Clima",
     "valor_medio": 1220,
     "quantidade_imoveis": 5,
-    "buscas": 30
+    "buscas": 32
   }
 }
