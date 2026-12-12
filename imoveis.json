@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-12T00:51:23",
+  "gerado_em": "2026-12-12T04:57:11",
   "total": 11,
   "imoveis": [
     {
@@ -137,16 +137,16 @@
     "buscas": 8
   },
   "campeao_locacao": {
-    "id": 14079,
-    "codigo": "14079",
-    "titulo_tipo": "Casa 2 quartos",
-    "endereco": "Rua Rancho Alegre, 87, Vila Nossa Senhora de Fátima, Guarulhos - SP",
-    "captador": "Maria Vendramini",
+    "id": 14102,
+    "codigo": "14102",
+    "titulo_tipo": "Kitnet 1 quarto",
+    "endereco": "Rua Mercúrio, 273 - 24, Jardim Bela Vista, Guarulhos - SP",
+    "captador": "Roque Lacerda",
     "tipo_negociacao": "Locação",
-    "valor": 3000,
-    "quartos": 2,
-    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14079/media/casa-2-quartos-vila-nossa-senhora-de-fatima-guarulhos-sp--a98dbf66--small.jpg",
-    "buscas": 22
+    "valor": 990,
+    "quartos": 1,
+    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14102/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg",
+    "buscas": 23
   },
   "tipologia_mais_buscada_venda": {
     "tipo": "Apartamento",
