@@ -1,7 +1,51 @@
 {
-  "gerado_em": "2026-12-11T04:52:28",
-  "total": 15,
+  "gerado_em": "2026-12-12T00:51:23",
+  "total": 11,
   "imoveis": [
+    {
+      "id": 14129,
+      "codigo": "14129",
+      "titulo_tipo": "Apartamento 3 quartos",
+      "endereco": "Rua Luzia Balzani, 225 - ap 73, Vila Moreira, Guarulhos - SP",
+      "captador": "Dalva Barros",
+      "tipo_negociacao": "Venda,Locação",
+      "valor": null,
+      "quartos": 3,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14129/media/apartamento-3-quartos-vila-moreira-guarulhos-sp--cc14f209--small.jpg"
+    },
+    {
+      "id": 14128,
+      "codigo": "14128",
+      "titulo_tipo": "Lote / Terreno",
+      "endereco": "Av. Sanatório, 2081, Jardim Modelo, São Paulo - SP",
+      "captador": "Andrea Marques",
+      "tipo_negociacao": "Locação",
+      "valor": 12000,
+      "quartos": null,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14128/media/lote--terreno-jardim-modelo-sao-paulo-sp--0364c718--small.jpg"
+    },
+    {
+      "id": 14127,
+      "codigo": "14127",
+      "titulo_tipo": "Apartamento 3 quartos",
+      "endereco": "Rua Alberto Hinoto Bento, 500 - 21, Macedo, Guarulhos - SP",
+      "captador": "Maria Vendramini",
+      "tipo_negociacao": "Venda,Locação",
+      "valor": null,
+      "quartos": 3,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14127/media/apartamento-3-quartos-macedo-guarulhos-sp--3d98905e--small.jpg"
+    },
+    {
+      "id": 14125,
+      "codigo": "14125",
+      "titulo_tipo": "Sobrado",
+      "endereco": "Alaa das Gaivotas, 30, Caraguata, Mairiporã - SP",
+      "captador": "Eduardo Brunet",
+      "tipo_negociacao": "Venda",
+      "valor": 4799000,
+      "quartos": null,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14125/media/sobrado-caraguata-mairipora-sp--a7d52597--small.png"
+    },
     {
       "id": 14124,
       "codigo": "14124",
@@ -36,39 +80,6 @@
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14122/media/apartamento-2-quartos-portal-dos-gramados-guarulhos-sp--31d86425--small.jpg"
     },
     {
-      "id": 14121,
-      "codigo": "14121",
-      "titulo_tipo": "Lote / Terreno",
-      "endereco": "Rua Jacareí, 170, Vila Rosália, Guarulhos - SP",
-      "captador": "Andrea Marques",
-      "tipo_negociacao": "Venda",
-      "valor": 790000,
-      "quartos": null,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14121/media/lote--terreno-vila-rosalia-guarulhos-sp--51a54fde--small.jpg"
-    },
-    {
-      "id": 14120,
-      "codigo": "14120",
-      "titulo_tipo": "Apartamento 2 quartos",
-      "endereco": "Rua Brasilândia, 311 - C045, Vila Bremen, Guarulhos - SP",
-      "captador": "Maria Vendramini",
-      "tipo_negociacao": "Locação",
-      "valor": 2090,
-      "quartos": 2,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14120/media/apartamento-vila-bremen-guarulhos-sp--8419c9e7--small.jpg"
-    },
-    {
-      "id": 14119,
-      "codigo": "14119",
-      "titulo_tipo": "Sobrado 3 quartos",
-      "endereco": "Rua Brigadeiro Lima e Silva, 585, Jardim Vila Galvão, Guarulhos - SP",
-      "captador": "Wagner Xavier",
-      "tipo_negociacao": "Venda",
-      "valor": 590000,
-      "quartos": 3,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14119/media/sobrado-3-quartos-jardim-vila-galvao-guarulhos-sp--6340cd6b--small.jpg"
-    },
-    {
       "id": 14118,
       "codigo": "14118",
       "titulo_tipo": "Apartamento 3 quartos",
@@ -78,50 +89,6 @@
       "valor": 720000,
       "quartos": 3,
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14118/media/apartamento-3-quartos-parque-mandaqui-sao-paulo-sp--301d570f--small.jpg"
-    },
-    {
-      "id": 14117,
-      "codigo": "14117",
-      "titulo_tipo": "Chácara / Sítio / Granja 4 quartos",
-      "endereco": "Rodovia Vereador Albino Rodrigues Neves km 49, 100, Santa Isabel, Santa Isabel, Sao Paulo - SP",
-      "captador": "Wagner Xavier",
-      "tipo_negociacao": "Locação",
-      "valor": 9000,
-      "quartos": 4,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14117/media/chacara--sitio--granja-4-quartos-santa-isabel-santa-isabel-sao-paulo-sp--2868d430--small.jpg"
-    },
-    {
-      "id": 14114,
-      "codigo": "14114",
-      "titulo_tipo": "Galpão",
-      "endereco": "Av. Patos, 686, Cidade Industrial Satélite de São Paulo, Guarulhos - SP",
-      "captador": "Denize Magalhães",
-      "tipo_negociacao": "Locação",
-      "valor": 25000,
-      "quartos": null,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14114/media/galpao-cidade-industrial-satelite-de-sao-paulo-guarulhos-sp--026517d1--small.jpg"
-    },
-    {
-      "id": 14113,
-      "codigo": "14113",
-      "titulo_tipo": "Casa 3 quartos",
-      "endereco": "Rua Tranquilo Luiz Rosa, 400, Recreio Maristela, Atibaia - SP",
-      "captador": "Denize Magalhães",
-      "tipo_negociacao": "Venda",
-      "valor": 770000,
-      "quartos": 3,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14113/media/casa-3-quartos-recreio-maristela-atibaia-sp--c8333c75--small.jpg"
-    },
-    {
-      "id": 14112,
-      "codigo": "14112",
-      "titulo_tipo": "Casa 3 quartos",
-      "endereco": "Rua Capri, 165 - B, Guaxinduva, Atibaia - SP",
-      "captador": "Denize Magalhães",
-      "tipo_negociacao": "Venda",
-      "valor": 680000,
-      "quartos": 3,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14112/media/casa-3-quartos-guaxinduva-atibaia-sp--95c5bfd8--small.jpg"
     },
     {
       "id": 14111,
@@ -144,17 +111,6 @@
       "valor": 270000,
       "quartos": 2,
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14110/media/apartamento-2-quartos-cocaia-guarulhos-sp--11b1cc88--small.jpg"
-    },
-    {
-      "id": 14103,
-      "codigo": "14103",
-      "titulo_tipo": "Lote / Terreno",
-      "endereco": "Rua das orquídeas, 55 - Residencial Pararanga, 100, Estância Santa Maria do Laranjal, Atibaia - SP",
-      "captador": "Denize Magalhães",
-      "tipo_negociacao": "Venda",
-      "valor": 377000,
-      "quartos": null,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14103/media/lote--terreno-estancia-santa-maria-do-laranjal-atibaia-sp--daaf3138--small.jpg"
     },
     {
       "id": 13350,
@@ -181,16 +137,16 @@
     "buscas": 8
   },
   "campeao_locacao": {
-    "id": 13886,
-    "codigo": "13886",
-    "titulo_tipo": "Kitnet 1 quarto",
-    "endereco": "Rua Professor Vasco de Queiroz Guimarães, 497 - Apto 05, Jardim Bom Clima, Guarulhos - SP",
-    "captador": "Roque Lacerda",
+    "id": 14079,
+    "codigo": "14079",
+    "titulo_tipo": "Casa 2 quartos",
+    "endereco": "Rua Rancho Alegre, 87, Vila Nossa Senhora de Fátima, Guarulhos - SP",
+    "captador": "Maria Vendramini",
     "tipo_negociacao": "Locação",
-    "valor": 1250,
-    "quartos": 1,
-    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/13886/media/kitnet-1-quarto-jardim-bom-clima-guarulhos-sp--cbf744ab--small.jpg",
-    "buscas": 21
+    "valor": 3000,
+    "quartos": 2,
+    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14079/media/casa-2-quartos-vila-nossa-senhora-de-fatima-guarulhos-sp--a98dbf66--small.jpg",
+    "buscas": 22
   },
   "tipologia_mais_buscada_venda": {
     "tipo": "Apartamento",
@@ -202,8 +158,8 @@
   "tipologia_mais_buscada_locacao": {
     "tipo": "Kitnet",
     "bairro": "Jardim Bom Clima",
-    "valor_medio": 1220,
-    "quantidade_imoveis": 5,
-    "buscas": 32
+    "valor_medio": 1217,
+    "quantidade_imoveis": 6,
+    "buscas": 37
   }
 }
