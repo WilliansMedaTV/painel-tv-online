@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-12T04:57:11",
+  "gerado_em": "2026-12-12T23:29:42",
   "total": 11,
   "imoveis": [
     {
@@ -146,7 +146,7 @@
     "valor": 990,
     "quartos": 1,
     "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14102/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg",
-    "buscas": 23
+    "buscas": 25
   },
   "tipologia_mais_buscada_venda": {
     "tipo": "Apartamento",
@@ -158,8 +158,8 @@
   "tipologia_mais_buscada_locacao": {
     "tipo": "Kitnet",
     "bairro": "Jardim Bom Clima",
-    "valor_medio": 1217,
-    "quantidade_imoveis": 6,
-    "buscas": 37
+    "valor_medio": 1214,
+    "quantidade_imoveis": 7,
+    "buscas": 39
   }
 }
