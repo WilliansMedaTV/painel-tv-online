@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-13T03:09:44",
+  "gerado_em": "2026-12-13T23:15:35",
   "total": 11,
   "imoveis": [
     {
@@ -146,14 +146,14 @@
     "valor": 990,
     "quartos": 1,
     "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14102/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg",
-    "buscas": 25
+    "buscas": 26
   },
   "tipologia_mais_buscada_venda": {
     "tipo": "Apartamento",
-    "bairro": "Vila Camargos",
-    "valor_medio": 270000,
-    "quantidade_imoveis": 1,
-    "buscas": 8
+    "bairro": "Centro",
+    "valor_medio": 283333,
+    "quantidade_imoveis": 3,
+    "buscas": 9
   },
   "tipologia_mais_buscada_locacao": {
     "tipo": "Kitnet",
