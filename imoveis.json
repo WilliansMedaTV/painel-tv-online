@@ -1,7 +1,18 @@
 {
-  "gerado_em": "2026-12-14T02:59:11",
-  "total": 11,
+  "gerado_em": "2026-12-15T05:06:54",
+  "total": 9,
   "imoveis": [
+    {
+      "id": 14130,
+      "codigo": "14130",
+      "titulo_tipo": "Apartamento 1 quarto",
+      "endereco": "Rua Mercúrio, 273 - 41, Jardim Santa Maria, Guarulhos - SP",
+      "captador": "Roque Lacerda",
+      "tipo_negociacao": "Locação",
+      "valor": 990,
+      "quartos": 1,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14130/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg"
+    },
     {
       "id": 14129,
       "codigo": "14129",
@@ -38,12 +49,12 @@
     {
       "id": 14125,
       "codigo": "14125",
-      "titulo_tipo": "Sobrado",
-      "endereco": "Alaa das Gaivotas, 30, Caraguata, Mairiporã - SP",
+      "titulo_tipo": "Sobrado 4 quartos",
+      "endereco": "Alameda das Gaivotas, 30, Caraguata, Mairiporã - SP",
       "captador": "Eduardo Brunet",
       "tipo_negociacao": "Venda",
       "valor": 4799000,
-      "quartos": null,
+      "quartos": 4,
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14125/media/sobrado-caraguata-mairipora-sp--a7d52597--small.png"
     },
     {
@@ -56,39 +67,6 @@
       "valor": 1500000,
       "quartos": 3,
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14124/media/sobrado-3-quartos-vila-maranduba-guarulhos-sp--35c94e36--small.jpg"
-    },
-    {
-      "id": 14123,
-      "codigo": "14123",
-      "titulo_tipo": "Galpão",
-      "endereco": "Rua João Assunção, 234, Parque São Miguel, Guarulhos - SP",
-      "captador": "Maria Vendramini",
-      "tipo_negociacao": "Locação",
-      "valor": 22000,
-      "quartos": null,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14123/media/galpao-parque-sao-miguel-guarulhos-sp--61b3b9fb--small.jpg"
-    },
-    {
-      "id": 14122,
-      "codigo": "14122",
-      "titulo_tipo": "Apartamento 2 quartos",
-      "endereco": "Avenida Benjamin Harris Hunicutt, 430 - Apto 51, Portal dos Gramados, Guarulhos - SP",
-      "captador": "Maria Vendramini",
-      "tipo_negociacao": "Venda",
-      "valor": 370000,
-      "quartos": 2,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14122/media/apartamento-2-quartos-portal-dos-gramados-guarulhos-sp--31d86425--small.jpg"
-    },
-    {
-      "id": 14118,
-      "codigo": "14118",
-      "titulo_tipo": "Apartamento 3 quartos",
-      "endereco": "Av. Santa Inês, 815 - 194, Parque Mandaqui, São Paulo - SP",
-      "captador": "Eddy Silva",
-      "tipo_negociacao": "Venda",
-      "valor": 720000,
-      "quartos": 3,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14118/media/apartamento-3-quartos-parque-mandaqui-sao-paulo-sp--301d570f--small.jpg"
     },
     {
       "id": 14111,
@@ -146,20 +124,20 @@
     "valor": 990,
     "quartos": 1,
     "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14102/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg",
-    "buscas": 26
+    "buscas": 35
   },
   "tipologia_mais_buscada_venda": {
     "tipo": "Apartamento",
     "bairro": "Centro",
     "valor_medio": 283333,
     "quantidade_imoveis": 3,
-    "buscas": 9
+    "buscas": 11
   },
   "tipologia_mais_buscada_locacao": {
     "tipo": "Kitnet",
     "bairro": "Jardim Bom Clima",
-    "valor_medio": 1214,
-    "quantidade_imoveis": 7,
-    "buscas": 39
+    "valor_medio": 1217,
+    "quantidade_imoveis": 6,
+    "buscas": 43
   }
 }
