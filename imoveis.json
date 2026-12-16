@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-16T04:34:48",
+  "gerado_em": "2026-12-16T17:05:55",
   "total": 10,
   "imoveis": [
     {
@@ -41,8 +41,8 @@
       "titulo_tipo": "Apartamento 3 quartos",
       "endereco": "Rua Alberto Hinoto Bento, 500 - 21, Macedo, Guarulhos - SP",
       "captador": "Maria Vendramini",
-      "tipo_negociacao": "Venda,Locação",
-      "valor": null,
+      "tipo_negociacao": "Locação",
+      "valor": 2700,
       "quartos": 3,
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14127/media/apartamento-3-quartos-macedo-guarulhos-sp--3d98905e--small.jpg"
     },
@@ -135,7 +135,7 @@
     "valor": 990,
     "quartos": 1,
     "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14102/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg",
-    "buscas": 37
+    "buscas": 39
   },
   "tipologia_mais_buscada_venda": {
     "tipo": "Apartamento",
@@ -148,7 +148,7 @@
     "tipo": "Kitnet",
     "bairro": "Jardim Bom Clima",
     "valor_medio": 1200,
-    "quantidade_imoveis": 7,
-    "buscas": 48
+    "quantidade_imoveis": 8,
+    "buscas": 52
   }
 }
