@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-15T09:20:22",
-  "total": 9,
+  "gerado_em": "2026-12-16T01:53:58",
+  "total": 10,
   "imoveis": [
     {
       "id": 14130,
@@ -45,6 +45,17 @@
       "valor": null,
       "quartos": 3,
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14127/media/apartamento-3-quartos-macedo-guarulhos-sp--3d98905e--small.jpg"
+    },
+    {
+      "id": 14126,
+      "codigo": "14126",
+      "titulo_tipo": "Apartamento 2 quartos",
+      "endereco": "Praça Marisa Marques, 82 - 33, Vila Rosália, Guarulhos - SP",
+      "captador": "Eduardo Brunet",
+      "tipo_negociacao": "Venda",
+      "valor": 580000,
+      "quartos": 2,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14126/media/apartamento-2-quartos-vila-rosalia-guarulhos-sp--3659f58a--small.jpg"
     },
     {
       "id": 14125,
@@ -124,7 +135,7 @@
     "valor": 990,
     "quartos": 1,
     "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14102/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg",
-    "buscas": 35
+    "buscas": 37
   },
   "tipologia_mais_buscada_venda": {
     "tipo": "Apartamento",
@@ -136,8 +147,8 @@
   "tipologia_mais_buscada_locacao": {
     "tipo": "Kitnet",
     "bairro": "Jardim Bom Clima",
-    "valor_medio": 1217,
-    "quantidade_imoveis": 6,
-    "buscas": 43
+    "valor_medio": 1200,
+    "quantidade_imoveis": 7,
+    "buscas": 48
   }
 }
