@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-16T19:50:13",
-  "total": 10,
+  "gerado_em": "2026-12-17T14:00:04",
+  "total": 7,
   "imoveis": [
     {
       "id": 14130,
@@ -69,39 +69,6 @@
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14125/media/sobrado-caraguata-mairipora-sp--a7d52597--small.png"
     },
     {
-      "id": 14124,
-      "codigo": "14124",
-      "titulo_tipo": "Sobrado 3 quartos",
-      "endereco": "Rua Vinte e Quatro de Outubro, 293, Vila Maranduba, Guarulhos - SP",
-      "captador": "Wagner Xavier",
-      "tipo_negociacao": "Venda",
-      "valor": 1500000,
-      "quartos": 3,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14124/media/sobrado-3-quartos-vila-maranduba-guarulhos-sp--35c94e36--small.jpg"
-    },
-    {
-      "id": 14111,
-      "codigo": "14111",
-      "titulo_tipo": "Apartamento 1 quarto",
-      "endereco": "Rua Maria Zintl, 297 - 408, Cocaia, Guarulhos - SP",
-      "captador": "Eduardo Brunet",
-      "tipo_negociacao": "Locação",
-      "valor": 1600,
-      "quartos": 1,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14111/media/apartamento-1-quarto-cocaia-guarulhos-sp--cb380725--small.jpg"
-    },
-    {
-      "id": 14110,
-      "codigo": "14110",
-      "titulo_tipo": "Apartamento 2 quartos",
-      "endereco": "Rua Maria Zintl, 261 - 302, Cocaia, Guarulhos - SP",
-      "captador": "Clayton Pereira",
-      "tipo_negociacao": "Venda",
-      "valor": 270000,
-      "quartos": 2,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14110/media/apartamento-2-quartos-cocaia-guarulhos-sp--11b1cc88--small.jpg"
-    },
-    {
       "id": 13350,
       "codigo": "13350",
       "titulo_tipo": "Prédio",
@@ -135,7 +102,7 @@
     "valor": 990,
     "quartos": 1,
     "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14102/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg",
-    "buscas": 39
+    "buscas": 41
   },
   "tipologia_mais_buscada_venda": {
     "tipo": "Apartamento",
@@ -148,7 +115,7 @@
     "tipo": "Kitnet",
     "bairro": "Jardim Bom Clima",
     "valor_medio": 1200,
-    "quantidade_imoveis": 8,
-    "buscas": 52
+    "quantidade_imoveis": 9,
+    "buscas": 54
   }
 }
