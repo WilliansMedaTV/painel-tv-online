@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-17T14:00:04",
-  "total": 7,
+  "gerado_em": "2026-12-17T17:10:52",
+  "total": 6,
   "imoveis": [
     {
       "id": 14130,
@@ -12,17 +12,6 @@
       "valor": 990,
       "quartos": 1,
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14130/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg"
-    },
-    {
-      "id": 14129,
-      "codigo": "14129",
-      "titulo_tipo": "Apartamento 3 quartos",
-      "endereco": "Rua Luzia Balzani, 225 - ap 73, Vila Moreira, Guarulhos - SP",
-      "captador": "Dalva Barros",
-      "tipo_negociacao": "Venda,Locação",
-      "valor": null,
-      "quartos": 3,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14129/media/apartamento-3-quartos-vila-moreira-guarulhos-sp--cc14f209--small.jpg"
     },
     {
       "id": 14128,
@@ -102,7 +91,7 @@
     "valor": 990,
     "quartos": 1,
     "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14102/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg",
-    "buscas": 41
+    "buscas": 43
   },
   "tipologia_mais_buscada_venda": {
     "tipo": "Apartamento",
