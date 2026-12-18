@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-18T13:32:35",
+  "gerado_em": "2026-12-18T17:15:00",
   "total": 5,
   "imoveis": [
     {
@@ -94,6 +94,6 @@
     "bairro": "Jardim Bom Clima",
     "valor_medio": 1200,
     "quantidade_imoveis": 9,
-    "buscas": 57
+    "buscas": 59
   }
 }
