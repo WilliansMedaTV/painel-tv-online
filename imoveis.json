@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-17T17:10:52",
-  "total": 6,
+  "gerado_em": "2026-12-18T13:32:35",
+  "total": 5,
   "imoveis": [
     {
       "id": 14130,
@@ -56,17 +56,6 @@
       "valor": 4799000,
       "quartos": 4,
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14125/media/sobrado-caraguata-mairipora-sp--a7d52597--small.png"
-    },
-    {
-      "id": 13350,
-      "codigo": "13350",
-      "titulo_tipo": "Prédio",
-      "endereco": "Rua Juramento, 187 - Entrada também pela Jequitaí, 124, Cidade Parque Brasília, Guarulhos - SP",
-      "captador": "Willians Meda",
-      "tipo_negociacao": "Venda",
-      "valor": 9000000,
-      "quartos": null,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/13350/media/789cb3343037b130303332303231b030342fb44ccd35b54c0600375b0558--small.jpg"
     }
   ],
   "campeao_venda": {
@@ -91,7 +80,7 @@
     "valor": 990,
     "quartos": 1,
     "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14102/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg",
-    "buscas": 43
+    "buscas": 45
   },
   "tipologia_mais_buscada_venda": {
     "tipo": "Apartamento",
@@ -105,6 +94,6 @@
     "bairro": "Jardim Bom Clima",
     "valor_medio": 1200,
     "quantidade_imoveis": 9,
-    "buscas": 54
+    "buscas": 57
   }
 }
