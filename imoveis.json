@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-18T17:15:00",
-  "total": 5,
+  "gerado_em": "2026-12-19T12:39:13",
+  "total": 2,
   "imoveis": [
     {
       "id": 14130,
@@ -14,28 +14,6 @@
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14130/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg"
     },
     {
-      "id": 14128,
-      "codigo": "14128",
-      "titulo_tipo": "Lote / Terreno",
-      "endereco": "Av. Sanatório, 2081, Jardim Modelo, São Paulo - SP",
-      "captador": "Andrea Marques",
-      "tipo_negociacao": "Locação",
-      "valor": 12000,
-      "quartos": null,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14128/media/lote--terreno-jardim-modelo-sao-paulo-sp--0364c718--small.jpg"
-    },
-    {
-      "id": 14127,
-      "codigo": "14127",
-      "titulo_tipo": "Apartamento 3 quartos",
-      "endereco": "Rua Alberto Hinoto Bento, 500 - 21, Macedo, Guarulhos - SP",
-      "captador": "Maria Vendramini",
-      "tipo_negociacao": "Locação",
-      "valor": 2700,
-      "quartos": 3,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14127/media/apartamento-3-quartos-macedo-guarulhos-sp--3d98905e--small.jpg"
-    },
-    {
       "id": 14126,
       "codigo": "14126",
       "titulo_tipo": "Apartamento 2 quartos",
@@ -45,17 +23,6 @@
       "valor": 580000,
       "quartos": 2,
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14126/media/apartamento-2-quartos-vila-rosalia-guarulhos-sp--3659f58a--small.jpg"
-    },
-    {
-      "id": 14125,
-      "codigo": "14125",
-      "titulo_tipo": "Sobrado 4 quartos",
-      "endereco": "Alameda das Gaivotas, 30, Caraguata, Mairiporã - SP",
-      "captador": "Eduardo Brunet",
-      "tipo_negociacao": "Venda",
-      "valor": 4799000,
-      "quartos": 4,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14125/media/sobrado-caraguata-mairipora-sp--a7d52597--small.png"
     }
   ],
   "campeao_venda": {
