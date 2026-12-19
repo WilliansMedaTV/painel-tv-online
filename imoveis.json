@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T12:39:13",
+  "gerado_em": "2026-12-19T16:26:40",
   "total": 2,
   "imoveis": [
     {
@@ -50,11 +50,11 @@
     "buscas": 45
   },
   "tipologia_mais_buscada_venda": {
-    "tipo": "Apartamento",
-    "bairro": "Centro",
-    "valor_medio": 283333,
-    "quantidade_imoveis": 3,
-    "buscas": 11
+    "tipo": "Casa",
+    "bairro": "Ponte Grande",
+    "valor_medio": 845000,
+    "quantidade_imoveis": 2,
+    "buscas": 9
   },
   "tipologia_mais_buscada_locacao": {
     "tipo": "Kitnet",
