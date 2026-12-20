@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T16:26:40",
+  "gerado_em": "2026-12-20T12:54:39",
   "total": 2,
   "imoveis": [
     {
@@ -26,16 +26,16 @@
     }
   ],
   "campeao_venda": {
-    "id": 14106,
-    "codigo": "14106",
-    "titulo_tipo": "Apartamento 1 quarto",
-    "endereco": "Rua do Rosário, 75 - 51, Vila Camargos, Guarulhos - SP",
-    "captador": "Andrea Marques",
+    "id": 432,
+    "codigo": "432",
+    "titulo_tipo": "Apartamento 2 quartos",
+    "endereco": "Avenida Salgado Filho, 3938 - 54, Centro, Guarulhos - SP",
+    "captador": "Flavio Oliveira",
     "tipo_negociacao": "Venda",
-    "valor": 270000,
-    "quartos": 1,
-    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14106/media/apartamento-1-quarto-vila-camargos-guarulhos-sp--fbffeb8a--small.jpg",
-    "buscas": 8
+    "valor": 230000,
+    "quartos": 2,
+    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/432/media/789c3334313632313033320092a686e926699996d9992600371d056e--small.jpg",
+    "buscas": 9
   },
   "campeao_locacao": {
     "id": 14102,
@@ -50,17 +50,17 @@
     "buscas": 45
   },
   "tipologia_mais_buscada_venda": {
-    "tipo": "Casa",
-    "bairro": "Ponte Grande",
-    "valor_medio": 845000,
+    "tipo": "Apartamento",
+    "bairro": "Centro",
+    "valor_medio": 265000,
     "quantidade_imoveis": 2,
-    "buscas": 9
+    "buscas": 11
   },
   "tipologia_mais_buscada_locacao": {
     "tipo": "Kitnet",
     "bairro": "Jardim Bom Clima",
     "valor_medio": 1200,
     "quantidade_imoveis": 9,
-    "buscas": 59
+    "buscas": 62
   }
 }
