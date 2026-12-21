@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-21T16:59:34",
+  "gerado_em": "2026-12-21T19:47:50",
   "total": 2,
   "imoveis": [
     {
@@ -47,7 +47,7 @@
     "valor": 990,
     "quartos": 1,
     "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14102/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg",
-    "buscas": 49
+    "buscas": 51
   },
   "tipologia_mais_buscada_venda": {
     "tipo": "Apartamento",
