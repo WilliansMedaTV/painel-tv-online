@@ -1,18 +1,7 @@
 {
-  "gerado_em": "2026-12-21T19:47:50",
-  "total": 2,
+  "gerado_em": "2026-12-22T14:46:18",
+  "total": 1,
   "imoveis": [
-    {
-      "id": 14130,
-      "codigo": "14130",
-      "titulo_tipo": "Apartamento 1 quarto",
-      "endereco": "Rua Mercúrio, 273 - 41, Jardim Santa Maria, Guarulhos - SP",
-      "captador": "Roque Lacerda",
-      "tipo_negociacao": "Locação",
-      "valor": 990,
-      "quartos": 1,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14130/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg"
-    },
     {
       "id": 14126,
       "codigo": "14126",
@@ -47,7 +36,7 @@
     "valor": 990,
     "quartos": 1,
     "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14102/media/789c3335313031373433323032313033ccae282b4b292b2d02003b70065b--small.jpg",
-    "buscas": 51
+    "buscas": 53
   },
   "tipologia_mais_buscada_venda": {
     "tipo": "Apartamento",
@@ -61,6 +50,6 @@
     "bairro": "Jardim Bom Clima",
     "valor_medio": 1200,
     "quantidade_imoveis": 9,
-    "buscas": 64
+    "buscas": 69
   }
 }
