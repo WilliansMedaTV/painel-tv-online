@@ -1,19 +1,7 @@
 {
-  "gerado_em": "2026-12-22T18:11:13",
-  "total": 1,
-  "imoveis": [
-    {
-      "id": 14126,
-      "codigo": "14126",
-      "titulo_tipo": "Apartamento 2 quartos",
-      "endereco": "Praça Marisa Marques, 82 - 33, Vila Rosália, Guarulhos - SP",
-      "captador": "Eduardo Brunet",
-      "tipo_negociacao": "Venda",
-      "valor": 580000,
-      "quartos": 2,
-      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14126/media/apartamento-2-quartos-vila-rosalia-guarulhos-sp--3659f58a--small.jpg"
-    }
-  ],
+  "gerado_em": "2026-12-23T14:40:01",
+  "total": 0,
+  "imoveis": [],
   "campeao_venda": {
     "id": 432,
     "codigo": "432",
