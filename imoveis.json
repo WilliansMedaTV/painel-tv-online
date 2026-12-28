@@ -1,7 +1,18 @@
 {
-  "gerado_em": "2026-12-27T17:16:31",
-  "total": 1,
+  "gerado_em": "2026-12-28T18:15:45",
+  "total": 2,
   "imoveis": [
+    {
+      "id": 818,
+      "codigo": "818",
+      "titulo_tipo": "Sobrado 3 quartos",
+      "endereco": "Rua Deiras, 172, Cidade Aracilia, Guarulhos - SP",
+      "captador": "Wagner Xavier",
+      "tipo_negociacao": "Venda",
+      "valor": 490000,
+      "quartos": 3,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/818/media/789c33363636313730333230323130352c4a364eb134302b0600370e0547--small.jpg"
+    },
     {
       "id": 90,
       "codigo": "90",
