@@ -1,7 +1,18 @@
 {
-  "gerado_em": "2026-12-31T15:19:03",
-  "total": 2,
+  "gerado_em": "2026-12-31T18:39:33",
+  "total": 3,
   "imoveis": [
+    {
+      "id": 14132,
+      "codigo": "14132",
+      "titulo_tipo": "Apartamento 2 quartos",
+      "endereco": "Rua Doná Margarida Galvão, 177 - Apto 12, Gopouva, Guarulhos - SP",
+      "captador": "Maria Vendramini",
+      "tipo_negociacao": "Venda,Locação",
+      "valor": null,
+      "quartos": 2,
+      "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/14132/media/apartamento-2-quartos-gopouva-guarulhos-sp--1a1d461b--small.jpg"
+    },
     {
       "id": 818,
       "codigo": "818",
