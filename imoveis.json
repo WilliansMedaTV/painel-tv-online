@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2027-01-01T15:38:57",
+  "gerado_em": "2027-01-01T18:53:47",
   "total": 3,
   "imoveis": [
     {
@@ -36,7 +36,18 @@
       "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/90/media/789c3336353430343033323032313035ac283549cbce492f000038f105f4--small.jpg"
     }
   ],
-  "campeao_venda": null,
+  "campeao_venda": {
+    "id": 1087,
+    "codigo": "1087",
+    "titulo_tipo": "Lote / Terreno",
+    "endereco": "Rua Manoel Quintão, 31, Jardim Tranquilidade, Guarulhos - SP",
+    "captador": "Andrea Marques",
+    "tipo_negociacao": "Venda",
+    "valor": 450000,
+    "quartos": null,
+    "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/1087/media/789c33313635b6343033323032313035b4302e4d322f492e010036de0591--small.jpg",
+    "buscas": 2
+  },
   "campeao_locacao": {
     "id": 338,
     "codigo": "338",
@@ -49,7 +60,13 @@
     "foto_url": "https://storage.robustcrm.com.br/williansmeda/files/imoveis/338/media/789c3337363532363033323032313035cc4a324a294a2d2b030038d905ee--small.jpg",
     "buscas": 2
   },
-  "tipologia_mais_buscada_venda": null,
+  "tipologia_mais_buscada_venda": {
+    "tipo": "Lote / Terreno",
+    "bairro": "Jardim Tranquilidade",
+    "valor_medio": 450000,
+    "quantidade_imoveis": 1,
+    "buscas": 2
+  },
   "tipologia_mais_buscada_locacao": {
     "tipo": "Sala",
     "bairro": "Jardim Santa Mena",
